@@ -19,7 +19,7 @@ Section sec:setting (no paper_claim names `Lefschetz11`, `BSDecomposition`,
 `intended_correspondence_X : formal_claim_X ↔ paper_claim_X` proved by reasoning, not `rfl`.
 
 PAPER_PATH: paper/uniruled_fourfolds_Technical_Monograph_2026.tex
-PAPER_SHA256: ef78b5e0174fea7ab07ad1ff3f06f76e757f0f941efe5f0411ad9b74a1c2ddd6
+PAPER_SHA256: 64b6bc463f9d6ad80dde4a03db47802eb8714f7a96b54aef5330938c1a72c707
 PAPER_SECTION: Sections 2 (sec:setting) and 3 (sec:results), Theorems 3-4 and Propositions 5-6
 
 PAPER_QUOTE_BEGIN
