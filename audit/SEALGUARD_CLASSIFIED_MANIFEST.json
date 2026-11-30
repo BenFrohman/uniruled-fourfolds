@@ -1,7 +1,7 @@
 {
   "schema": "pointer-to-ci-artifact",
   "status": "This is not a certificate.",
-  "replaces": "The file committed at 7f2432066b019c3d5c1a4782a91d7fe53b232ed2 (2026-10-25) under this name. It recorded a 'SealGuard' manifest with a Merkle root and an Ed25519 signature over the files of that commit. It was not produced by this repository's CI. Its original content is kept in git history at that commit.",
+  "replaces": "The file committed at 7f2432066b019c3d5c1a4782a91d7fe53b232ed2 (2026-10-25) under this name. It recorded a 'SealGuard' manifest with a Merkle root and an Ed25519 signature over the files of that commit. It was not produced by this repository's CI. Its original content is kept in git history at that commit, and a byte-identical copy is kept at historical/audit/SEALGUARD_CLASSIFIED_MANIFEST.json.",
   "certificate": "The only certificate for any commit of this repository is the official GitHub Actions artifact 'kernel-certificate' of the workflow .github/workflows/kernel-certificate.yml run on that commit (lake-manifest.json and its sha256, toolchain and elan/lake/lean versions, the full lake build log, the sorry/axiom scan, #print axioms output and the external leanchecker re-check), together with the artifact 'truth-gate-report' of .github/workflows/truth-gate.yml.",
   "runs": [
     "https://github.com/BenFrohman/uniruled-fourfolds/actions/workflows/kernel-certificate.yml",
