@@ -10,7 +10,7 @@ unfolds to it, the correspondence is `Iff.rfl` and proves nothing. That is forbi
 ## The lock in this repository
 - Semantics file: `UniruledFourfolds/Semantics.lean`, one `formal_claim_X`, `paper_claim_X`,
   `intended_correspondence_X` triple for every theorem and proposition of the paper.
-- Paper: `paper/uniruled_fourfolds_Technical_Monograph_2026.tex`, sha256 `1c7be94dfb711ab4eb380503da5cb9780dcb0358d86b2660b7747b095782df32`.
+- Paper: `paper/uniruled_fourfolds_Technical_Monograph_2026.tex`, sha256 `ef78b5e0174fea7ab07ad1ff3f06f76e757f0f941efe5f0411ad9b74a1c2ddd6`.
 - Claims: `reduction` (thm:reduction), `uniruled` (thm:uniruled), `consistent` (prop:consistent), `l11_needed` (prop:independent), `bs_needed` (prop:independent), `cl_needed` (prop:independent), `u_needed` (prop:independent).
 - Whole paper: `scripts/truth_gate_check.py` fails if any `theorem`, `proposition`, `lemma` or
   `corollary` environment of the paper has a label that no claim covers.
