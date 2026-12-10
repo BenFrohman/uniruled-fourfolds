@@ -97,3 +97,9 @@ No file here declares the cycle class map surjective for every fourfold. That wo
 - [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23652973.svg)](https://doi.org/10.5281/zenodo.23652973) Uniruled Fourfolds in Lean 4: A Conditional Cycle-Class Reduction under Four Named Hypotheses (L11), (BS), (CL), (U) — all versions: [10.5281/zenodo.23652973](https://doi.org/10.5281/zenodo.23652973) (v1.0.0, superseded: [10.5281/zenodo.23652974](https://doi.org/10.5281/zenodo.23652974))
 - [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23632803.svg)](https://doi.org/10.5281/zenodo.23632803) Cohomological Obstructions, Atiyah-Hirzebruch Integral Torsion Differentials, and Conditional Mukai-Lattice Cycle Reductions on Smooth Projective Fourfolds — all versions: [10.5281/zenodo.23632803](https://doi.org/10.5281/zenodo.23632803); latest version: [10.5281/zenodo.23632804](https://doi.org/10.5281/zenodo.23632804)
 - [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23867557.svg)](https://doi.org/10.5281/zenodo.23867557) Uniruled Fourfolds and Mukai Lattice Cycle Reductions in Lean 4: Conditional Cycle-Class Frameworks — all versions: [10.5281/zenodo.23867557](https://doi.org/10.5281/zenodo.23867557); latest version: [10.5281/zenodo.23867558](https://doi.org/10.5281/zenodo.23867558)
+
+## Zenodo records: current versions
+
+Zenodo records cited above or linking to this repository, with their concept DOI and the current version on Zenodo. Version DOIs cited elsewhere in this README for a specific earlier version are left as they were.
+
+- Uniruled Fourfolds in Lean 4: A Conditional Cycle-Class Reduction under Four Named Hypotheses (L11), (BS), (CL), (U): concept DOI (all versions) [10.5281/zenodo.23652973](https://doi.org/10.5281/zenodo.23652973); current version 1.1.3 (2026-11-30) [10.5281/zenodo.24698544](https://doi.org/10.5281/zenodo.24698544).
