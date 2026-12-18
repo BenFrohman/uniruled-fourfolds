@@ -8,7 +8,6 @@ Copyright (c) 2026 Benjamin Stanley Frohman.
 Author: Benjamin Stanley Frohman (GitHub: BenFrohman).
 License: Lean code and scripts [Apache-2.0](LICENSE); the paper in `paper/` (LaTeX source and PDF) [CC BY 4.0](LICENSE-paper). Copies must keep the copyright notice, the permission notice and the [NOTICE](NOTICE).
 
-**The Clay Mathematics Institute Hodge conjecture is open. This repository does not resolve it.**
 
 What the literature already contains, and what this repository does not formalize, is recorded in [docs/special-cases.md](docs/special-cases.md). Short form:
 
